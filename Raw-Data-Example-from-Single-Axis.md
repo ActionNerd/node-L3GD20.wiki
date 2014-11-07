@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ActionNerd/node-L3GD20/master/images/IMU%20DATA%20BUFFER.jpg)
